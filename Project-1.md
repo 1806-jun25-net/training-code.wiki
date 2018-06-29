@@ -2,12 +2,13 @@
 June 25 2018 Reston .NET / Nick Escalona
 
 ## functionality
-* user can place pizza orders to locations
+* place pizza order to a location for a user
+* get a suggested order for a user based on his order history
+* search users by name
 * display details of an order
 * display all order history of a location
 * display all order history of a user
 * display order history sorted by earliest, latest, cheapest, most expensive
-* search users by name
 * save all data to disk in XML format
 * load all data from disk
 
@@ -26,7 +27,7 @@ June 25 2018 Reston .NET / Nick Escalona
 ### user
 * has first name, last name, etc.
 * has a default location to order from
-* has a suggested order based on order history
+* cannot place more than one order from the same location within two hours
 
 ### order
 * has a location
@@ -35,10 +36,13 @@ June 25 2018 Reston .NET / Nick Escalona
 * can have at most 12 pizzas
 * total value cannot exceed $500
 
-### pizza
-
 ### location
+* has an inventory of pizza ingredients
+* inventory decreases when orders are accepted
+* rejects orders that cannot be fulfilled with remaining inventory
 * has order history
+
+### pizza
 
 ## technologies
 * C#/.NET
