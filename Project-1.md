@@ -11,6 +11,7 @@ June 25 2018 Reston .NET / Nick Escalona
 * display order history sorted by earliest, latest, cheapest, most expensive
 * save all data to disk in XML format
 * load all data from disk
+* exit application
 
 ## structure
 ### class library
