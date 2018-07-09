@@ -14,8 +14,12 @@ June 25 2018 Reston .NET / Nick Escalona
 * exit application
 
 ## structure
+### data access
+* dbcontext and the models in its dbsets must be here
+
 ### class library
 * all business logic must be here
+* use repository pattern to provide data access in terms of the class library models
 
 ### user interface
 * interactive console application
@@ -47,5 +51,6 @@ June 25 2018 Reston .NET / Nick Escalona
 
 ## technologies
 * C#/.NET
+* Entity Framework
 * xUnit, NUnit, or MSTest
 * NLog
