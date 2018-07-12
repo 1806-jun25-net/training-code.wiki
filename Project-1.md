@@ -9,7 +9,6 @@ June 25 2018 Reston .NET / Nick Escalona
 * display all order history of a location
 * display all order history of a user
 * display order history sorted by earliest, latest, cheapest, most expensive
-* exit application
 
 ## structure
 ### data access
