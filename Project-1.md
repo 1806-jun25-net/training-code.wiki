@@ -9,8 +9,6 @@ June 25 2018 Reston .NET / Nick Escalona
 * display all order history of a location
 * display all order history of a user
 * display order history sorted by earliest, latest, cheapest, most expensive
-* save all data to disk in XML format
-* load all data from disk
 * exit application
 
 ## structure
@@ -22,8 +20,7 @@ June 25 2018 Reston .NET / Nick Escalona
 * use repository pattern to provide data access in terms of the class library models
 
 ### user interface
-* interactive console application
-* only display-related code can be here
+* MVC web application
 
 ### unit test
 * use TDD for some of the application
@@ -52,5 +49,6 @@ June 25 2018 Reston .NET / Nick Escalona
 ## technologies
 * C#/.NET
 * Entity Framework
+* ASP.NET MVC
 * xUnit, NUnit, or MSTest
 * NLog
